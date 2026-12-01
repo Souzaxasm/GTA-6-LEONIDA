@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071116">
+  <meta name="description" content="Leonida — Guia Interativo de GTA VI. Explore o mapa, regiões, missões, serviços, armas e veículos em uma experiência comunitária e não oficial.">
+  <title>Leonida | Guia Interativo de GTA VI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <meta property="og:type" content="website">\n  <meta property="og:title" content="Leonida | Guia Interativo de GTA VI">\n  <meta property="og:description" content="Explore o mapa de Leonida, missões, serviços, armas e veículos em um guia interativo feito por fãs.">\n  <meta name="twitter:card" content="summary">\n  <link rel="icon" type="image/svg+xml" href="img/favicon.svg">\n  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Pular para o conteúdo</a>
+  <div class="noise"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Leonida — início">
+      <span class="brand-mark">L</span>
+      <span><b>LEONIDA</b><small>GUIA INTERATIVO DE GTA VI</small></span>
+    </a>
+    <div class="top-meta"><span class="live-dot"></span> COMMUNITY DATABASE <span class="meta-divider">/</span> V. 1.0</div>
+    <span class="topbar-right"><button class="theme-btn" id="themeToggle" type="button">☀️ CLARO</button><button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">☰</button></span>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> WELCOME TO THE STATE OF</p>
+        <h1>LEONIDA<span>.</span></h1>
+        <p class="hero-sub">Seu guia interativo para explorar Vice City e além.</p>
+        <div class="hero-actions">
+          <button class="primary-btn" data-go="map">EXPLORAR MAPA <span>↗</span></button>
+          <span class="hero-note">MAPA • MISSÕES • SERVIÇOS • ARMAS • VEÍCULOS</span>
+        </div>
+      </div>
+      <div class="hero-stamp">
+        <div class="stamp-ring">FIELD NOTES · 2026 · LEONIDA · FIELD NOTES ·</div>
+        <strong>VI</strong><small>THE GREAT STATE<br>OF LEONIDA</small>
+      </div>
+      <div class="hero-bottom"><span>26°07' N — 80°08' W</span><span>VICE CITY, USA</span></div>
+    </section>
+
+    <section class="home-extras" aria-label="Destaques e como usar o guia">
+      <div class="carousel" id="carousel" role="region" aria-roledescription="carrossel" aria-label="Destaques do guia de Leonida">
+        <div class="car-track" id="carTrack" aria-live="off">
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="1 de 5">
+            <img data-mapcrop="50% 50%" data-scale="1.13" alt="Visão geral do mapa cartográfico de Leonida com suas ilhas, cidades e rodovias">
+            <div class="car-caption"><h3>MAPA COMPLETO DE LEONIDA</h3><p>Navegue pelo estado inteiro com zoom e arraste, e marque os locais que já encontrou.</p></div>
+          </div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="2 de 5">
+            <img data-mapcrop="30% 70%" data-scale="2.6" alt="Detalhe ampliado do mapa na região sul de Leonida">
+            <div class="car-caption"><h3>REGIÕES E CIDADES</h3><p>Do litoral às áreas rurais: filtre por cidades, natureza, ilhas e costa.</p></div>
+          </div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="3 de 5">
+            <img data-mapcrop="75% 25%" data-scale="2.6" alt="Detalhe ampliado do mapa na região norte de Leonida">
+            <div class="car-caption"><h3>MISSÕES E SERVIÇOS</h3><p>Missões da história, tarefas secundárias, barbearias, lojas de armas e oficinas.</p></div>
+          </div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="4 de 5">
+            <svg class="car-art" viewBox="0 0 800 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="g4" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1a0f2e"/><stop offset="1" stop-color="#7a2c4f"/></linearGradient></defs><rect width="800" height="360" fill="url(#g4)"/><circle cx="600" cy="110" r="70" fill="#ff9b62" opacity=".9"/><rect y="250" width="800" height="110" fill="#0a1c22"/><g fill="#eaf1ec"><rect x="420" y="190" width="220" height="44" rx="14"/><rect x="460" y="162" width="120" height="40" rx="12"/></g><circle cx="470" cy="238" r="20" fill="#071116" stroke="#eaf1ec" stroke-width="5"/><circle cx="590" cy="238" r="20" fill="#071116" stroke="#eaf1ec" stroke-width="5"/></svg>
+            <div class="car-caption"><h3>GARAGEM DE VEÍCULOS</h3><p>Carros, motos, barcos e aeronaves em cartões com busca e filtros por categoria.</p></div>
+          </div>
+          <div class="car-slide" role="group" aria-roledescription="slide" aria-label="5 de 5">
+            <svg class="car-art" viewBox="0 0 800 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="g5" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a1c22"/><stop offset="1" stop-color="#14575a"/></linearGradient></defs><rect width="800" height="360" fill="url(#g5)"/><g fill="none" stroke="#35d7cf" stroke-width="6" opacity=".85"><circle cx="600" cy="150" r="70"/><circle cx="600" cy="150" r="30"/><path d="M600 55v40M600 205v40M505 150h40M655 150h40"/></g><g fill="#c9ed79"><rect x="120" y="215" width="190" height="16" rx="6"/><rect x="150" y="190" width="70" height="30" rx="6"/></g></svg>
+            <div class="car-caption"><h3>ARSENAL</h3><p>Catálogo de armas por tipo, com fabricante e atributos de referência da comunidade.</p></div>
+          </div>
+        </div>
+        <button class="car-btn car-prev" id="carPrev" aria-label="Slide anterior">‹</button>
+        <button class="car-btn car-next" id="carNext" aria-label="Próximo slide">›</button>
+        <div class="car-bar" id="carDots"><button class="car-pause" id="carPause" aria-pressed="false">⏸ PAUSAR</button></div>
+      </div>
+      <div class="info-cards" aria-label="Cartões explicativos">
+        <article class="info-card"><span class="ic" aria-hidden="true">🗺️</span><h3>COMO USAR O MAPA</h3><p>Role para ampliar, arraste para mover e clique nos pins para abrir os detalhes do local.</p><button type="button" data-go="map">ABRIR MAPA</button></article>
+        <article class="info-card"><span class="ic" aria-hidden="true">🔎</span><h3>BUSCA E FILTROS</h3><p>Cada aba tem uma barra de pesquisa e botões de filtro para achar missões, armas e veículos rápido.</p><button type="button" data-go="missions">VER MISSÕES</button></article>
+        <article class="info-card"><span class="ic" aria-hidden="true">🌗</span><h3>MODO CLARO E ESCURO</h3><p>Troque o tema no botão do topo ou deixe no modo automático, que segue a preferência do seu sistema.</p><button type="button" data-go="a11y">AJUSTES</button></article>
+        <article class="info-card"><span class="ic" aria-hidden="true">♿</span><h3>ACESSIBILIDADE</h3><p>Aumente as fontes, ative alto contraste, reduza animações e use o teclado em todo o site.</p><button type="button" data-go="a11y">ABRIR PAINEL</button></article>
+      </div>
+    </section>
+
+    <nav class="main-nav" id="mainNav" aria-label="Navegação principal">
+      <button class="nav-tab active" data-tab="map"><span class="nav-number">01</span> MAPA <i>↗</i></button>
+      <button class="nav-tab" data-tab="missions"><span class="nav-number">02</span> MISSÕES & LOCAIS <i>↗</i></button>
+      <button class="nav-tab" data-tab="weapons"><span class="nav-number">03</span> ARMAS <i>↗</i></button>
+      <button class="nav-tab" data-tab="vehicles"><span class="nav-number">04</span> VEÍCULOS <i>↗</i></button>
+      <button class="nav-tab" data-tab="a11y"><span class="nav-number">05</span> ACESSIBILIDADE <i>↗</i></button>
+      <button class="nav-tab" data-tab="contact"><span class="nav-number">06</span> CONTATO <i>↗</i></button>
+      <button class="nav-tab" data-tab="login"><span class="nav-number">07</span> LOGIN <i>↗</i></button>
+      <div class="nav-caption">LEONIDA DATABASE <span>●</span></div>
+    </nav>
+
+    <section class="page-section active" id="page-map">
+      <div class="section-heading">
+        <div><p class="eyebrow">01 / GEOGRAPHY & DISCOVERY</p><h2>MAPA DE <em>LEONIDA</em></h2></div>
+        <p class="section-description">Explore Leonida, filtre carros raros, personagens, missões secundárias e atividades. Os pins coloridos indicam a região confirmada; o link abre a fonte com o ponto detalhado.</p>
+      </div>
+      <div class="map-toolbar">
+        <label class="search-box"><span>⌕</span><input id="mapSearch" type="search" placeholder="Buscar cidade, região ou local..." autocomplete="off"><kbd>ENTER</kbd></label>
+        <div class="map-filters" id="mapFilters">
+          <button class="filter-chip active" data-filter="all">TODOS</button>
+          <button class="filter-chip" data-filter="region">REGIÕES</button>
+          <button class="filter-chip" data-filter="city">CIDADES</button>
+          <button class="filter-chip" data-filter="nature">NATUREZA</button>
+          <button class="filter-chip" data-filter="coast">ILHAS & COSTA</button>
+          <button class="filter-chip" data-filter="vehicle">CARROS RAROS</button>
+          <button class="filter-chip" data-filter="stranger">MISSÕES SECUNDÁRIAS</button>
+          <button class="filter-chip" data-filter="activity">ATIVIDADES</button>
+          <button class="filter-chip" data-filter="gun">ARMAS / LOJAS</button>
+          <button class="filter-chip" data-filter="hair">BARBEARIAS</button>
+          <button class="filter-chip" data-filter="mech">MECÂNICO</button>
+        </div>
+      </div>
+      <div class="map-layout">
+        <div class="map-frame" id="mapFrame">
+          <div class="map-topline"><span><i class="live-dot"></i> LEONIDA / CARTOGRAPHIC VIEW</span><span id="zoomReadout">ZOOM 100%</span></div>
+          <div class="map-viewport" id="mapViewport">
+            <div class="map-stage" id="mapStage">
+              <img src="img/mapa-leonida.jpg" alt="Mapa cartográfico do estado fictício de Leonida" draggable="false">
+              <div id="mapMarkers"></div>
+            </div>
+          </div>
+          <div class="map-controls">
+            <div class="zoom-controls"><button id="zoomOut" aria-label="Diminuir zoom">−</button><button id="zoomIn" aria-label="Aumentar zoom">+</button><button id="resetMap" aria-label="Redefinir mapa">⟲</button></div>
+            <span class="map-hint">ROLE PARA ZOOM • ARRASTE PARA MOVER</span>
+            <button class="map-fullscreen" id="fullscreenBtn">TELA CHEIA ↗</button>
+          </div>
+        </div>
+        <aside class="map-sidebar map-tracker-sidebar">
+          <div class="side-card selected-place" id="placeDetails">
+            <p class="eyebrow">LOCATION INTEL</p><span class="detail-index">LEONIDA / 001</span>
+            <h3>EXPLORE LEONIDA</h3><p>Selecione um marcador para abrir os detalhes. Os pontos do mapa são referências aproximadas.</p>
+            <div class="detail-coord">STATE OVERVIEW <span>GTA VI</span></div>
+          </div>
+          <div class="side-card tracker-card">
+            <div class="side-title"><h4>MAP PROGRESS</h4><span id="trackerProgress">0%</span></div>
+            <div class="tracker-meter"><span id="trackerBar"></span></div>
+            <div class="tracker-sub"><span id="trackerFound">0 encontrados</span><span id="trackerTotal">12 locais</span></div>
+            <div class="tracker-actions"><button type="button" id="showAllPlaces">MOSTRAR TODOS</button><button type="button" id="hideFoundPlaces">OCULTAR ENCONTRADOS</button></div>
+          </div>
+          <div class="side-card layer-card">
+            <div class="side-title"><h4>CAMADAS & CATEGORIAS</h4><span id="placeCount">12</span></div>
+            <label class="layer-toggle"><input type="checkbox" data-layer="city" checked><i></i><span>Cidades e localidades</span></label>
+            <label class="layer-toggle"><input type="checkbox" data-layer="region" checked><i></i><span>Regiões e condados</span></label>
+            <label class="layer-toggle"><input type="checkbox" data-layer="nature" checked><i></i><span>Natureza e parques</span></label>
+            <label class="layer-toggle"><input type="checkbox" data-layer="coast" checked><i></i><span>Ilhas e litoral</span></label>
+            <label class="layer-toggle"><input type="checkbox" data-layer="vehicle" checked><i></i><span>Carros raros / especiais</span></label>
+            <label class="layer-toggle"><input type="checkbox" data-layer="stranger" checked><i></i><span>Personagens / missões secundárias</span></label>
+            <label class="layer-toggle"><input type="checkbox" data-layer="activity" checked><i></i><span>Atividades e desafios</span></label>
+            <label class="layer-toggle"><input type="checkbox" data-layer="gun" checked><i></i><span>Lojas de armas (Ammu-Nation)</span></label>
+            <label class="layer-toggle"><input type="checkbox" data-layer="hair" checked><i></i><span>Barbearias e salões</span></label>
+            <label class="layer-toggle"><input type="checkbox" data-layer="mech" checked><i></i><span>Mecânico (Pay 'n' Spray / Mod)</span></label>
+            <div class="custom-pin-box"><b>MARCADOR PERSONALIZADO</b><p>Adicione seus próprios pontos ao mapa com Shift + clique.</p><button type="button" id="exportProgress">EXPORTAR PROGRESSO ↗</button></div>
+          </div>
+          <div class="side-card">
+            <div class="side-title"><h4>CHECKLIST DE LOCAIS</h4><span id="checklistCount">0/12</span></div>
+            <div class="location-list tracker-list" id="locationList"></div>
+          </div>
+          <div class="map-legend"><span><i class="legend-dot cyan"></i> Cidade / região</span><span><i class="legend-dot lime"></i> Natureza / costa</span><span><i class="legend-dot" style="background:#ff9b62"></i> Carros raros</span><span><i class="legend-dot" style="background:#b28cff"></i> Missões secundárias</span><span><i class="legend-dot" style="background:#ffd166"></i> Atividades</span><span><i class="legend-dot gun"></i> Armas / Ammu-Nation</span><span><i class="legend-dot hair"></i> Barbearias</span><span><i class="legend-dot mech"></i> Mecânico</span></div>
+        </aside>
+      </div>
+      <p class="source-note">Os marcadores de cidades e regiões são referências aproximadas posicionadas sobre o mapa enviado — não são coordenadas oficiais. Os pontos de cidades e regiões são aproximados. O diretório de missões e serviços foi atualizado com informações pós-lançamento; locais sem posição verificada aparecem em lista, sem pin falso. Use Shift + clique para criar seus próprios pins; o progresso fica salvo neste navegador.</p>
+    </section>
+
+
+    <section class="page-section" id="page-missions">
+      <div class="section-heading">
+        <div><p class="eyebrow">02 / STORY, SIDE JOBS & SERVICES</p><h2>GUIA DE <em>LEONIDA</em></h2></div>
+        <p class="section-description">Missões da história, tarefas opcionais, barbearias, salões, lojas de armas e serviços. Pesquise pelo nome e filtre por categoria ou capítulo.</p>
+      </div>
+      <div class="directory-tabs" id="directoryTabs">
+        <button class="filter-chip active" data-directory="missions">MISSÕES</button>
+        <button class="filter-chip" data-directory="hair">BARBEARIAS & SALÕES</button>
+        <button class="filter-chip" data-directory="services">LOJAS & SERVIÇOS</button>
+      </div>
+      <div class="vehicle-toolbar">
+        <label class="search-box"><span>⌕</span><input id="directorySearch" type="search" placeholder="Buscar missão, barbearia, Ammu-Nation..." autocomplete="off"></label>
+        <div class="map-filters" id="directoryFilters"></div>
+      </div>
+      <div class="directory-summary" id="directorySummary"></div>
+      <div class="directory-grid" id="directoryGrid"></div>
+      <div class="verification-banner"><span>i</span><div><b>FONTES E MAPA COMPLETO</b><p>Diretório compilado com guias pós-lançamento. Para consultar milhares de pins já catalogados e coordenadas mais detalhadas, abra também o <a href="https://www.gtabase.com/gta-6/map/" target="_blank" rel="noopener">mapa interativo do GTABase</a>, o <a href="https://gta6tracker.org/" target="_blank" rel="noopener">GTA 6 Tracker</a> e o <a href="https://www.gtaboom.com/gta-6-story-mode-guide-ba58" target="_blank" rel="noopener">guia de missões do GTA BOOM</a>. Os endereços não são inventados quando a fonte não fornece posição precisa.</p></div></div>
+    </section>
+
+    <section class="page-section" id="page-weapons">
+      <div class="section-heading">
+        <div><p class="eyebrow">02 / ARMORY DATABASE</p><h2>ARSENAL DE <em>LEONIDA</em></h2></div>
+        <p class="section-description">Catálogo visual de armas registradas em GTA VI. Nomes, preços e atributos usam referências comunitárias pós-lançamento e podem mudar com atualizações.</p>
+      </div>
+      <div class="vehicle-toolbar">
+        <label class="search-box"><span>⌕</span><input id="weaponSearch" type="search" placeholder="Buscar arma ou fabricante..." autocomplete="off"></label>
+        <div class="map-filters" id="weaponFilters">
+          <button class="filter-chip active" data-filter="all">TODAS</button><button class="filter-chip" data-filter="pistol">PISTOLAS</button><button class="filter-chip" data-filter="revolver">REVÓLVERES</button><button class="filter-chip" data-filter="smg">SUBMETRALHADORAS</button><button class="filter-chip" data-filter="shotgun">ESCOPETAS</button><button class="filter-chip" data-filter="rifle">RIFLES</button><button class="filter-chip" data-filter="machine">METRALHADORAS</button><button class="filter-chip" data-filter="sniper">SNIPERS</button><button class="filter-chip" data-filter="heavy">PESADAS</button><button class="filter-chip" data-filter="melee">CORPO A CORPO</button><button class="filter-chip" data-filter="thrown">ARREMESSÁVEIS</button>
+        </div>
+      </div>
+      <div class="vehicle-grid" id="weaponGrid"></div>
+      <div class="verification-banner"><span>✓</span><div><b>REGISTRO E PROCEDÊNCIA</b><p>Armas pertencentes ao universo ficcional do jogo. Imagens de gameplay e dados de catálogo creditados ao GTA Playbook; confira a fonte vinculada em cada registro.</p></div></div>
+    </section>
+
+    <section class="page-section" id="page-vehicles">
+      <div class="section-heading">
+        <div><p class="eyebrow">03 / TRANSPORT & MOBILITY</p><h2>GARAGEM DE <em>LEONIDA</em></h2></div>
+        <p class="section-description">Veículos identificados em materiais oficiais e bases pós-lançamento. Atributos e locais de obtenção serão ampliados conforme houver dados verificáveis.</p>
+      </div>
+      <div class="vehicle-toolbar">
+        <label class="search-box"><span>⌕</span><input id="vehicleSearch" type="search" placeholder="Buscar veículo ou fabricante..." autocomplete="off"></label>
+        <div class="map-filters" id="vehicleFilters">
+          <button class="filter-chip active" data-filter="all">TODOS</button>
+          <button class="filter-chip" data-filter="car">CARROS</button>
+          <button class="filter-chip" data-filter="bike">MOTOS</button>
+          <button class="filter-chip" data-filter="water">AQUÁTICOS</button>
+          <button class="filter-chip" data-filter="air">AÉREOS</button>
+          <button class="filter-chip" data-filter="super">SUPERCARROS</button>
+        </div>
+      </div>
+      <div class="vehicle-grid" id="vehicleGrid"></div>
+      <div class="verification-banner"><span>✓</span><div><b>POLÍTICA DE CONFIRMAÇÃO</b><p>“Confirmado” significa que o nome aparece em material oficial da Rockstar. A classificação do tipo de veículo é editorial quando o nome ou a imagem não especifica todos os detalhes.</p></div></div>
+    </section>
+    <section class="page-section" id="page-a11y">
+      <div class="section-heading">
+        <div><p class="eyebrow">05 / ACCESSIBILITY</p><h2>ACESSI<em>BILIDADE</em></h2></div>
+        <p class="section-description">Ajuste o site às suas necessidades. As escolhas ficam salvas neste navegador e valem em todas as abas.</p>
+      </div>
+      <div class="a11y-grid">
+        <div class="a11y-opt"><h3>TEMA</h3><p>Escuro, claro ou o mesmo do seu dispositivo.</p>
+          <div class="seg" id="segTheme" role="group" aria-label="Tema"><button type="button" data-v="dark">🌙 Escuro</button><button type="button" data-v="light">☀️ Claro</button><button type="button" data-v="auto">⚙️ Automático</button></div></div>
+        <div class="a11y-opt"><h3>TAMANHO DO TEXTO</h3><p>Amplia a página inteira, inclusive os textos pequenos.</p>
+          <div class="seg" id="segZoom" role="group" aria-label="Tamanho do texto"><button type="button" data-v="1">A 100%</button><button type="button" data-v="1.15">A+ 115%</button><button type="button" data-v="1.3">A++ 130%</button><button type="button" data-v="1.5">A+++ 150%</button></div></div>
+        <div class="a11y-opt"><h3>ALTO CONTRASTE</h3><p>Preto e amarelo com bordas brancas, para baixa visão.</p><label class="switch"><input type="checkbox" id="optHc"> Ativar alto contraste</label></div>
+        <div class="a11y-opt"><h3>REDUZIR MOVIMENTO</h3><p>Desliga transições e animações, inclusive a troca automática do carrossel.</p><label class="switch"><input type="checkbox" id="optMotion"> Reduzir animações</label></div>
+        <div class="a11y-opt"><h3>FONTE MAIS LEGÍVEL</h3><p>Troca as fontes de estilo por Verdana/Arial com mais espaço entre letras.</p><label class="switch"><input type="checkbox" id="optReadable"> Fonte legível</label></div>
+        <div class="a11y-opt"><h3>LEITURA CONFORTÁVEL</h3><p>Aumenta o espaçamento entre linhas e sublinha todos os links.</p><label class="switch" style="margin-bottom:10px"><input type="checkbox" id="optSpacing"> Espaçamento entre linhas</label><label class="switch"><input type="checkbox" id="optLinks"> Sublinhar links</label></div>
+      </div>
+      <div class="a11y-preview" aria-live="polite">Texto de exemplo: Leonida é o estado fictício de GTA VI. Este parágrafo muda conforme suas escolhas acima.</div>
+      <p style="margin-top:14px"><button type="button" class="btn-ghost" id="a11yReset">RESTAURAR PADRÃO</button></p>
+    </section>
+
+    <section class="page-section" id="page-contact">
+      <div class="section-heading">
+        <div><p class="eyebrow">06 / CONTACT</p><h2>FALE <em>CONOSCO</em></h2></div>
+        <p class="section-description">Encontrou um erro, tem uma sugestão de local ou quer corrigir uma informação? Envie pelo formulário.</p>
+      </div>
+      <div class="two-col">
+        <div class="form-card">
+          <h3>ENVIAR MENSAGEM</h3>
+          <form id="contactForm" novalidate>
+            <div class="field"><label for="cName">Nome</label><input id="cName" type="text" autocomplete="name" required aria-describedby="cNameErr"><span class="err" id="cNameErr" role="alert"></span></div>
+            <div class="field"><label for="cMail">E-mail</label><input id="cMail" type="email" autocomplete="email" required aria-describedby="cMailHint cMailErr"><span class="hint" id="cMailHint">Usaremos apenas para responder.</span><span class="err" id="cMailErr" role="alert"></span></div>
+            <div class="field"><label for="cSubj">Assunto</label><select id="cSubj" required aria-describedby="cSubjErr"><option value="">Selecione…</option><option>Sugestão de local</option><option>Correção de informação</option><option>Problema no site</option><option>Outro assunto</option></select><span class="err" id="cSubjErr" role="alert"></span></div>
+            <div class="field"><label for="cMsg">Mensagem</label><textarea id="cMsg" required minlength="10" maxlength="600" aria-describedby="cMsgHint cMsgErr"></textarea><span class="hint" id="cMsgHint"><span id="cCount">0</span>/600 caracteres</span><span class="err" id="cMsgErr" role="alert"></span></div>
+            <label class="check"><input type="checkbox" id="cOk" required> <span>Concordo em enviar estes dados para contato sobre o projeto.</span></label>
+            <span class="err" id="cOkErr" role="alert" style="display:block;margin:-8px 0 12px;font-size:12.5px;color:#ff8f8f;font-weight:600"></span>
+            <div class="form-actions"><button class="btn-solid" type="submit">ENVIAR</button><button class="btn-ghost" type="reset" id="cReset">LIMPAR</button></div>
+            <div class="form-status" id="cStatus" role="status"></div>
+          </form>
+        </div>
+        <aside class="side-info"><h3>SOBRE O PROJETO</h3><p>Guia interativo feito por um fã, para a disciplina de Desenvolvimento de Interfaces (CEUB). Não é afiliado à Rockstar Games.</p><h3>ANTES DE ESCREVER</h3><ul><li>Diga qual aba ou local tem o problema.</li><li>Se puder, informe a fonte da informação.</li><li>Não envie dados pessoais sensíveis.</li></ul><p>Este formulário é uma demonstração: a mensagem é validada e guardada só no seu navegador, sem servidor.</p></aside>
+      </div>
+    </section>
+
+    <section class="page-section" id="page-login">
+      <div class="section-heading">
+        <div><p class="eyebrow">07 / ACCOUNT</p><h2>ÁREA DO <em>EXPLORADOR</em></h2></div>
+        <p class="section-description">Entre para identificar seu progresso no mapa. Demonstração de interface: não há servidor e nenhuma senha é guardada.</p>
+      </div>
+      <div class="two-col">
+        <div class="form-card" id="loginCard">
+          <h3>ENTRAR</h3>
+          <form id="loginForm" novalidate>
+            <div class="field"><label for="lMail">E-mail</label><input id="lMail" type="email" autocomplete="username" required aria-describedby="lMailErr"><span class="err" id="lMailErr" role="alert"></span></div>
+            <div class="field"><label for="lPass">Senha</label><input id="lPass" type="password" autocomplete="current-password" required minlength="6" aria-describedby="lPassHint lPassErr"><span class="hint" id="lPassHint">Mínimo de 6 caracteres.</span><span class="err" id="lPassErr" role="alert"></span></div>
+            <label class="check"><input type="checkbox" id="lShow"> <span>Mostrar senha</span></label>
+            <div class="form-actions"><button class="btn-solid" type="submit">ENTRAR</button></div>
+            <div class="form-status" id="lStatus" role="status"></div>
+          </form>
+        </div>
+        <aside class="side-info" id="loginSide"><h3>POR QUE ENTRAR?</h3><ul><li>Identifica você no topo do site.</li><li>Demonstra o fluxo de login com validação acessível.</li><li>Mensagens de erro lidas por leitores de tela.</li></ul><p id="loginWho">Você ainda não entrou.</p><p><button type="button" class="btn-ghost" id="logoutBtn" hidden>SAIR</button></p></aside>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-brand"><span class="brand-mark">L</span><div><b>LEONIDA</b><small>GUIA INTERATIVO DE GTA VI</small></div></div>
+    <p>FAN-MADE PROJECT • NÃO OFICIAL • NÃO AFILIADO À ROCKSTAR GAMES</p>
+    <a href="https://www.rockstargames.com/VI" target="_blank" rel="noopener">ROCKSTAR GAMES ↗</a>
+  </footer>
+  <div class="intel-modal" id="intelModal" aria-hidden="true"><div class="intel-card" role="dialog" aria-modal="true"><button class="intel-close" id="intelClose" aria-label="Fechar">×</button><div id="intelBody"></div></div></div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="js/app.js"></script>
+<script src="js/extra.js"></script>
+</body>
+</html>
