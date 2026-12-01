@@ -1,11 +1,11 @@
-[README.md](https://github.com/user-attachments/files/35681788/README.md)
+(https://github.com/user-attachments/files/35681788/README.md)
 <div align="center">
 
 # LEONIDA // GTA VI INTERACTIVE GUIDE
 
 **Mapa interativo e guia de exploração de Leonida — Grand Theft Auto VI**
 
-[🌐 **ABRIR O SITE**](https://souzaxasm.github.io/Leonida-GTA-6/)
+[🌐 **ABRIR O SITE**](https://souzaxasm.github.io/GTA-6-LEONIDA/)
 
 </div>
 
