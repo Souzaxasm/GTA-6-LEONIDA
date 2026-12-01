@@ -1,4 +1,4 @@
-(https://github.com/user-attachments/files/35681788/README.md)
+
 <div align="center">
 
 # LEONIDA // GTA VI INTERACTIVE GUIDE
